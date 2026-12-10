@@ -10,13 +10,17 @@
 
 ---
 
+> [!WARNING]
+> **Archived and unmaintained repository**  
+> This repository has been **archived**. Its content is outdated and **will no longer be updated**.
+>
+> * 🌐 **Official SIMANFOR website:** [https://www.simanfor.es](https://www.simanfor.es)
+> * 📚 **Up-to-date official documentation:** [SIMANFOR Documentation Portal](https://simanfor.github.io/en/) · [Equivalent section](https://simanfor.github.io/en/users/outputs/01_outputs/)
+> * 📧 **Contact:** [simanfor.forest@uva.es](mailto:simanfor.forest@uva.es)
+
 [SIMANFOR](https://www.simanfor.es) is a Decision Support System that allows the simulation of forest management alternatives.
 
 This repository is focused on understanding the results obtained from simulations and how to interpret and analyze them to get the most out of them.
-
-> 🚧 **Official documentation portal under construction:**  
-> We are centralizing and migrating all SIMANFOR documentation, guides, and resources to our new web portal: **[https://simanfor.github.io/](https://simanfor.github.io/)**.  
-> During this transition period, this repository remains active and fully available for consultation. You can track progress in the repository [simanfor/simanfor.github.io](https://github.com/simanfor/simanfor.github.io).
 
 ---
 
@@ -43,6 +47,6 @@ For more SIMANFOR content, videos, publications and how to cite, visit:
 
 ---
 
-![simanfor](https://raw.githubusercontent.com/simanfor/.github/main/skills/simanfor-public-md-documentation/resources/simanfor.png)
+![simanfor](https://raw.githubusercontent.com/simanfor/.github/main/docs/logos/simanfor.png)
 
-![SMART_GIR](https://raw.githubusercontent.com/simanfor/.github/main/skills/simanfor-public-md-documentation/resources/SMART_GIR.png)
+![SMART_GIR](https://raw.githubusercontent.com/simanfor/.github/main/docs/logos/SMART_GIR.png)

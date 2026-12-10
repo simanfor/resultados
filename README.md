@@ -10,13 +10,17 @@
 
 ---
 
+> [!WARNING]
+> **Repositorio archivado y sin mantenimiento**  
+> Este repositorio ha sido **archivado**. Su contenido ha quedado desactualizado y **no recibirá nuevas actualizaciones**.
+>
+> * 🌐 **Web oficial de SIMANFOR:** [https://www.simanfor.es](https://www.simanfor.es)
+> * 📚 **Documentación oficial actualizada:** [Portal de documentación de SIMANFOR](https://simanfor.github.io/) · [Sección equivalente](https://simanfor.github.io/users/outputs/01_outputs/)
+> * 📧 **Contacto:** [simanfor.forest@uva.es](mailto:simanfor.forest@uva.es)
+
 [SIMANFOR](https://www.simanfor.es) es una herramienta de apoyo a la toma de decisiones que permite la simulación de alternativas de gestión forestal.
 
 Este repositorio está enfocado en conocer qué resultados se obtienen de las simulaciones y cómo interpretarlos y analizarlos para sacarles el mayor provecho.
-
-> 🚧 **Portal de documentación oficial en construcción:**  
-> Estamos centralizando y migrando todos los contenidos de documentación, guías y recursos de SIMANFOR a nuestro nuevo portal web: **[https://simanfor.github.io/](https://simanfor.github.io/)**.  
-> Durante este proceso de transición, este repositorio continúa activo y plenamente disponible para su consulta. Puedes seguir los avances en el repositorio [simanfor/simanfor.github.io](https://github.com/simanfor/simanfor.github.io).
 
 ---
 
@@ -43,6 +47,6 @@ Para más contenidos de SIMANFOR, vídeos, publicaciones y cómo citar, visita:
 
 ---
 
-![simanfor](https://raw.githubusercontent.com/simanfor/.github/main/skills/simanfor-public-md-documentation/resources/simanfor.png)
+![simanfor](https://raw.githubusercontent.com/simanfor/.github/main/docs/logos/simanfor.png)
 
-![SMART_GIR](https://raw.githubusercontent.com/simanfor/.github/main/skills/simanfor-public-md-documentation/resources/SMART_GIR.png)
+![SMART_GIR](https://raw.githubusercontent.com/simanfor/.github/main/docs/logos/SMART_GIR.png)

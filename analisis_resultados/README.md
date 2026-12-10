@@ -29,6 +29,6 @@
 
 ---
 
-![simanfor](https://raw.githubusercontent.com/simanfor/.github/main/skills/simanfor-public-md-documentation/resources/simanfor.png)
+![simanfor](https://raw.githubusercontent.com/simanfor/.github/main/docs/logos/simanfor.png)
 
-![SMART_GIR](https://raw.githubusercontent.com/simanfor/.github/main/skills/simanfor-public-md-documentation/resources/SMART_GIR.png)
+![SMART_GIR](https://raw.githubusercontent.com/simanfor/.github/main/docs/logos/SMART_GIR.png)
